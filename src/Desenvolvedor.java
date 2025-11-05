@@ -9,8 +9,6 @@ public class Desenvolvedor extends Funcionario {
         this.bonusPorProjeto = bonusPorProjeto;
     }
 
-    Access denied.
-    @Override
     public double calcularSalarioTotal() {
         return this.salarioBase + this.bonusPorProjeto;
     }
